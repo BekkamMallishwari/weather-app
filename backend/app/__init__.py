@@ -1,0 +1,2 @@
+# WeatherWise AI - Backend Application
+
