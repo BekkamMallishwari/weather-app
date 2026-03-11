@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     OPENWEATHER_BASE_URL: str = "https://api.openweathermap.org/data/2.5"
     
     # Grok AI (xAI)
-    GROK_API_KEY: str = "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"
+    GROK_API_KEY: str = "YOUR_GROK_API_KEY_HERE"
     GROK_BASE_URL: str = "https://api.x.ai/v1"
     
     # App
